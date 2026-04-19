@@ -9,7 +9,7 @@ Soy docente de Desarrollo de Software, enseñando a jóvenes de Bachillerato. Me
 Python 🐍 | Java ☕ | MySQL 🗄️  |  HTML 🌐  | CSS 🎨  | Figma ✏️  | Flutter 📱  
 
 ## 📌 Proyectos:
-Próximamente.
+Próximamente..
 
 ## 📧 Contacto:
 - Email: alumnos.soft@gmail.com
