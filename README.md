@@ -1,10 +1,15 @@
-# Hola, soy Oscar Alvarado!
+# Oscar Alvarado 👨‍💻
 
----
- 
-## Sobre mi
+Bienvenidos a mi espacio Git.
 
-Soy un apasionado por el mundo del desarrollo de software, me encanta afrontar nuevos retos en mi trabajo, de igual forma me gusta enseñar a los demás sobre el mundo del software pero también estoy dispuesto a escuchar y aprender de los demás.
+## 🧑‍🏫 Sobre mí:
+Soy docente de Desarrollo de Software, con más de 25 años de experiencia en esta área, enseñando a jóvenes de Bachillerato. Me apasiona aprender y mantenerme actualizado con las nuevas tecnologías.
 
- ---
+## 🛠️ Tecnologías:
+Python 🐍 | Java ☕ | MySQL 🗄️  |  HTML 🌐  | CSS 🎨  | Figma ✏️  | Flutter 📱  
 
+## 📌 Proyectos:
+Próximamente...
+
+## 📧 Contacto:
+- Email: alumnos.soft@gmail.com
