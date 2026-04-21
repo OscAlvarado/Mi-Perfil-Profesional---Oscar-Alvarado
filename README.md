@@ -1,4 +1,4 @@
-# Oscar Alvarado 👨‍💻
+# .: Oscar Alvarado 👨‍💻
 
 Bienvenidos a mi espacio Git.
 
